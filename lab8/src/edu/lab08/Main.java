@@ -1,7 +1,12 @@
 package edu.lab08;
 
+import javax.swing.*;
+
 public class Main {
-    void main() {
-        IO.println(String.format("Hello and welcome!"));
+    public static void main(String[] args) {
+        SwingUtilities.invokeLater(() -> {
+            MainForm form = new MainForm("Momenty bezwładności");
+            form.setVisible(true);
+        });
     }
 }
